@@ -7,7 +7,7 @@ The following is preliminary list of topics that we might explore for Prewired w
 ## Robotics
 
 ## Internet of Things
-######    Resource for ESP8266:  tinylink.in/prewiredworkshop
+######    [Resource for ESP8266](tinylink.in/prewiredworkshop)
 
 ## Data Visualisation
 
