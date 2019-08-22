@@ -32,10 +32,13 @@ Preliminary list of topics...
 
 ### Games
 
+* Snake on Micro:bit (EaRS)
+* Rock, Paper, Scissors (EaRS)
+
 ### Robotics
 
 * self-balancing mobile robots
-* Remote controlled car with Micro:bits
+* Remote controlled car with Micro:bits (EaRS)
 
 ### Electronics 101
 
