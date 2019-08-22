@@ -35,6 +35,7 @@ Preliminary list of topics...
 ### Robotics
 
 * self-balancing mobile robots
+* Remote controlled car with Micro:bits
 
 ### Electronics 101
 
