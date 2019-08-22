@@ -30,6 +30,11 @@ For every workshop there should be at least one mentor who takes ownership of de
 
 Preliminary list of topics...
 
+### General
+
+* thingy on OSS licensing
+  * Not sure how to make this into a workshop but it could be a cool talk
+
 ### Games
 
 * Snake on Micro:bit (EaRS)
