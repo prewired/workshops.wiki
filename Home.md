@@ -45,7 +45,19 @@ Preliminary list of topics...
 * self-balancing mobile robots
 * Remote controlled car with Micro:bits (EaRS)
 
+### Cybersecurity
+* Prompted exercise to control a public display (and show name in lights)
+ESP8266 controlled lights/display. 1) find SSID, 2) connect, get login screen, suggest common ID/passwords to try, succeed and get User sign in screen showing  company/device, google and find website - user manual + binary code, text search for "password" and find default, use manual to post own name. Display name until next person cracks it.
+
 ### Electronics 101
+(Maybe one topic a week ? )
+Batteries (volt, current) ==> energy) ==> power -> static electricity, lighting, electric cars -> supercapitors.
+Capacitor (smooth,filter, storage)
+Resistor - pull up, voltage drop, rating, values
+Diode -> LED - (voltage drop resistor)
+Semiconductors (transistor, MOSFET, SCR/TRIAC)
+AC vs DC, mains/battery.
+Transformer -> inductor -> magnetism, motor, radio waves. Back EMF
 
 ### Networking
 
