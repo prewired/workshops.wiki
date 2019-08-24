@@ -57,7 +57,9 @@ Resistor - pull up, voltage drop, rating, values
 Diode -> LED - (voltage drop resistor)
 Semiconductors (transistor, MOSFET, SCR/TRIAC)
 AC vs DC, mains/battery.
-Transformer -> inductor -> magnetism, motor, radio waves. Back EMF
+Transformer -> inductor -> magnetism, radio waves, relay, motor, back EMF.
+
+### Soldering, using a multimeter, other skills ?
 
 ### Networking
 
