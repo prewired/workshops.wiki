@@ -67,6 +67,8 @@ Transformer -> inductor -> magnetism, radio waves, relay, motor, back EMF.
 
 ### Intro to Linux / be your own sysadmin
 
+### Version control - GIT + general good coding practice
+
 ### Python
 
 #### Beginner
