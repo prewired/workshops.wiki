@@ -51,7 +51,7 @@ ESP8266 controlled lights/display. 1) find SSID, 2) connect, get login screen, s
 
 ### Electronics 101
 (Maybe one topic a week ? )
-Batteries (volt, current) ==> energy) ==> power -> static electricity, lighting, electric cars -> supercapitors.
+Batteries (volt, current) ==> power ==> energy -> static electricity, lighting, electric cars -> supercapitors.
 Capacitor (smooth,filter, storage)
 Resistor - pull up, voltage drop, rating, values
 Diode -> LED - (voltage drop resistor)
