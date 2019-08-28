@@ -42,28 +42,32 @@ Preliminary list of topics...
 
 ### Robotics
 
-* self-balancing mobile robots
+* Self-balancing mobile robots
 * Remote controlled car with Micro:bits (EaRS)
 
 ### Cybersecurity
 * Prompted exercise to control a public display (and show name in lights)
-ESP8266 controlled lights/display. 1) find SSID, 2) connect, get login screen, suggest common ID/passwords to try, succeed and get User sign in screen showing  company/device, google and find website - user manual + binary code, text search for "password" and find default, use manual to post own name. Display name until next person cracks it.
+ESP8266 controlled lights/display. 
+
+1. find SSID, 
+2. connect, get login screen, suggest common ID/passwords to try, succeed and get User sign in screen showing  company/device, google and find website - user manual + binary code, text search for "password" and find default, use manual to post own name. Display name until next person cracks it.
 
 ### Electronics 101
 (Maybe one topic a week ? )
-Batteries (volt, current) ==> power ==> energy -> static electricity, lighting, electric cars -> supercapitors.
-Capacitor (smooth,filter, storage)
-Resistor - pull up, voltage drop, rating, values
-Diode -> LED - (voltage drop resistor)
-Semiconductors (transistor, MOSFET, SCR/TRIAC)
-AC vs DC, mains/battery.
-Transformer -> inductor -> magnetism, radio waves, relay, motor, back EMF.
 
-### Soldering, using a multimeter, other skills ?
+* Batteries (volt, current) ==> power ==> energy -> static electricity, lighting, electric cars -> supercapitors.
+* Capacitor (smooth,filter, storage)
+* Resistor - pull up, voltage drop, rating, values
+* Diode -> LED - (voltage drop resistor)
+* Semiconductors (transistor, MOSFET, SCR/TRIAC)
+* AC vs DC, mains/battery.
+* Transformer -> inductor -> magnetism, radio waves, relay, motor, back EMF.
 
-### Networking
+#### Soldering, using a multimeter, other skills ?
 
 ### Building a computer from basic components
+
+### Networking
 
 ### Intro to Linux / be your own sysadmin
 
@@ -86,7 +90,7 @@ Transformer -> inductor -> magnetism, radio waves, relay, motor, back EMF.
 ### Internet of Things
 
 * [Resource for ESP8266](http://tinylink.in/prewiredworkshop)
-
+* Using [Node-RED](https://nodered.org) to control devices -- see also [Node-RED Guide](http://noderedguide.com). The visual programming approach would work well for kids who are used to Scratch.
 
 ## HTML, CSS, Javascript
 
