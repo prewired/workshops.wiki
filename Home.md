@@ -38,12 +38,14 @@ Preliminary list of topics...
 ### Games
 
 * Snake on Micro:bit (EaRS)
-* Rock, Paper, Scissors (EaRS)
+* Rock, Paper, Scissors (EaRS) (This one is short and would make an easy test)
 
 ### Robotics
 
 * Self-balancing mobile robots
 * Remote controlled car with Micro:bits (EaRS)
+
+David: I am talking to EaRS about their workshops. I can run them myself. They are fun and friendly for beginners 
 
 ### Cybersecurity
 * Prompted exercise to control a public display (and show name in lights)
@@ -65,6 +67,8 @@ ESP8266 controlled lights/display.
 
 #### Soldering, using a multimeter, other skills ?
 
+David: I am not sure we can do this safely. Our insurance would probably not be okay with it either.
+
 ### Building a computer from basic components
 
 ### Networking
@@ -73,7 +77,13 @@ ESP8266 controlled lights/display.
 
 ### Version control - GIT + general good coding practice
 
+David: 
+* I can make redo my git workshop to be nicer. We can stretch it out and make it interactive. 
+* I noticed that even kids that know how to use git don't actually know what they are doing most of the time. So we may even do a more "in depth" workshop
+
 ### Python
+
+David: I feel like it's more interesting to do workshops where they do python instead of a straight up python workshop. The Micro:bit workshops I have are good for this. They also force you to figure things out.
 
 #### Beginner
 
@@ -92,11 +102,13 @@ ESP8266 controlled lights/display.
 * [Resource for ESP8266](http://tinylink.in/prewiredworkshop)
 * Using [Node-RED](https://nodered.org) to control devices -- see also [Node-RED Guide](http://noderedguide.com). The visual programming approach would work well for kids who are used to Scratch.
 
-## HTML, CSS, Javascript
+### HTML, CSS, Javascript
 
 * HTML elements; write your basic page and put it on a server
 * Add some CSS
 * Try to write a consistent set of pages (menus, consistent headers) and bang your head in frustration; learn a simple framework (which one?)
 * Execute JS in the browser
 
-## Data Visualisation and Maps
+David: maybe show them something like jekyll instead? It's a super easy and nice way to get their websites up. 
+
+### Data Visualisation and Maps
