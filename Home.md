@@ -55,19 +55,15 @@ ESP8266 controlled lights/display.
 2. connect, get login screen, suggest common ID/passwords to try, succeed and get User sign in screen showing  company/device, google and find website - user manual + binary code, text search for "password" and find default, use manual to post own name. Display name until next person cracks it.
 
 ### Electronics 101
-(Maybe one topic a week ? )
+(Maybe two weeks or more depending on time spent simulating ? )
 
-* Batteries (volt, current) ==> power ==> energy -> static electricity, lighting, electric cars -> supercapitors.
-* Capacitor (smooth,filter, storage)
-* Resistor - pull up, voltage drop, rating, values
-* Diode -> LED - (voltage drop resistor)
+* Batteries (volt, current, capacity) ==> energy ==> power -> static electricity, lighting, electric cars -> supercapitors. Choose a battery for a project: volts/current/chemistry/capacity tradeoffs
+* Capacitor (smooth, filter, storage) voltage, polarity, material
+* Resistor - pull up, voltage drop, divider rating, values (colours)
+* Diode -> LED - (one way, polarity, voltage drop resistor)
 * Semiconductors (transistor, MOSFET, SCR/TRIAC)
-* AC vs DC, mains/battery.
+* AC vs DC, mains/battery. Safety, step up/down.
 * Transformer -> inductor -> magnetism, radio waves, relay, motor, back EMF.
-
-#### Soldering, using a multimeter, other skills ?
-
-David: I am not sure we can do this safely. Our insurance would probably not be okay with it either.
 
 ### Building a computer from basic components
 
