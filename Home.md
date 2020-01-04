@@ -57,19 +57,35 @@ ESP8266 controlled lights/display.
 ### Electronics 101
 (Maybe two weeks or more depending on time spent simulating ? )
 
-* Hand out a selection of batteries. Assume building a project. What thoughts do they have ? Introduce volt, milliamp, size(capacity), chemistry. What do they know about any of these ? Discuss voltage of various items.
+* Powering gadgets
+Hand out a selection of batteries. Assume building a project. What thoughts do they have ? Introduce volt, milliamp, size(capacity), chemistry. What do they know about any of these ? Discuss voltage of various items.
 (car battery, torch, Raspberry Pi, USB supply, mobile phone, Tesla, house mains. Which are dangerous ? Even low voltage can start a fire if current high - power a combination of V & I.)
 Show clip art illustrating volt/amp/ohm. Discuss current. Discuss energy then power, emphasise difference. Discuss power requirements of various items (light bulb, sound system, heater, Tesla). Show formula for power. 
 What other forms of electricity are there ? Static, lightning. Discuss characteristics. Mention how static can damage electronics. Final discussion about tradeoffs when choosing a battery for a project. Mention internal leakage and internal resistance. (Could have a practical session now using simulator ? 
 
-* Resistor - pull up, voltage drop, divider rating, values (colours)
+* Connecting to gadgets
+Resistors - used to stop I/O pins floating, and to protect them (eg LED). Revisit clip art for volt/amp/ohm. Discuss how restriction leads to voltage drop. So can make a voltage divider. Ohms law, V=I/R. Value and ratings, colour code. Example resistors. Simulator exercise ?
 
-* Capacitor (smooth, filter, storage) voltage, polarity, material. Suercapacitor
+* Cleaning the power supply
+Discuss spikes (transients), surges, dips, noise and effect on sensitive electronics.
+Show clip art for capacitor. Discuss how it smooths and is used in power supplies and surge protectors.
+Ask if DC can pass through. Can AC ? 
+Describe supercapacitors. Pros/cons over batteries. How used in regenerative braking. Also some small gadgets and toys. How capacity is measured. Different chemistry, polarity, voltage, etc, similar to batteries. Example capacitors.
+Simulator exercise ?
 
-* Diode -> LED - (one way, polarity, voltage drop resistor)
-* Semiconductors (transistor, MOSFET, SCR/TRIAC)
-* AC vs DC, mains/battery. Safety, step up/down.
-* Transformer -> inductor -> magnetism, radio waves, relay, motor, back EMF.
+* Protecting gadgets and getting DC from AC
+Use LED to introduce diodes, must be right way round. Show symbol and explain one way current.
+Mention back emf and damage it causes, how it can be dumped harmlessly. 
+Rectifying AC, half wave, full wave, then smoothing with capacitors
+
+* Electronics of gadgets
+Passive versus active components. Transistor like a diode with a valve so 3 wires. 3rd wire controls valve and can turn on/off the current and as small effort to turn it can amplify. 
+Belongs to family of semiconductors. Many kinds (transistor, MOSFET, SCR/TRIAC) 
+
+* Radio
+Transformer -> inductor -> magnetism, radio waves, relay, motor, back EMF.
+
+
 
 ### Building a computer from basic components
 
