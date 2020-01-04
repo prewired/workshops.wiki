@@ -60,11 +60,12 @@ ESP8266 controlled lights/display.
 * Hand out a selection of batteries. Assume building a project. What thoughts do they have ? Introduce volt, milliamp, size(capacity), chemistry. What do they know about any of these ? Discuss voltage of various items.
 (car battery, torch, Raspberry Pi, USB supply, mobile phone, Tesla, house mains. Which are dangerous ? Even low voltage can start a fire if current high - power a combination of V & I.)
 Show clip art illustrating volt/amp/ohm. Discuss current. Discuss energy then power, emphasise difference. Discuss power requirements of various items (light bulb, sound system, heater, Tesla). Show formula for power. 
-What other forms of electricity are there ? Static, lightning. Discuss characteristics. Mention how static can damage electronics. Final discussion about tradeoffs when choosing a battery for a project. 
+What other forms of electricity are there ? Static, lightning. Discuss characteristics. Mention how static can damage electronics. Final discussion about tradeoffs when choosing a battery for a project. Mention internal leakage and internal resistance. (Could have a practical session now using simulator ? 
 
- Batteries (volt, current, capacity) ==> energy ==> power -> static electricity, lighting, electric cars -> supercapitors. Choose a battery for a project: volts/current/chemistry/capacity tradeoffs
-* Capacitor (smooth, filter, storage) voltage, polarity, material
 * Resistor - pull up, voltage drop, divider rating, values (colours)
+
+* Capacitor (smooth, filter, storage) voltage, polarity, material. Suercapacitor
+
 * Diode -> LED - (one way, polarity, voltage drop resistor)
 * Semiconductors (transistor, MOSFET, SCR/TRIAC)
 * AC vs DC, mains/battery. Safety, step up/down.
