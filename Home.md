@@ -61,7 +61,7 @@ ESP8266 controlled lights/display.
 Hand out a selection of batteries. Assume building a project. What thoughts do they have ? Introduce volt, milliamp, size(capacity), chemistry. What do they know about any of these ? Discuss voltage of various items.
 (car battery, torch, Raspberry Pi, USB supply, mobile phone, Tesla, house mains. Which are dangerous ? Even low voltage can start a fire if current high - power a combination of V & I.)
 Show clip art illustrating volt/amp/ohm. Discuss current. Discuss energy then power, emphasise difference. Discuss power requirements of various items (light bulb, sound system, heater, Tesla). Show formula for power. 
-What other forms of electricity are there ? Static, lightning. Discuss characteristics. Mention how static can damage electronics. Final discussion about tradeoffs when choosing a battery for a project. Mention internal leakage and internal resistance. (Could have a practical session now using simulator ? 
+What other forms of electricity are there ? Static, lightning. Discuss characteristics. Mention how static can damage electronics. Final discussion about tradeoffs when choosing a battery for a project. Mention internal leakage and internal resistance. (Could have a practical session now using simulator ?)
 
 * Connecting to gadgets
 Resistors - used to stop I/O pins floating, and to protect them (eg LED). Revisit clip art for volt/amp/ohm. Discuss how restriction leads to voltage drop. So can make a voltage divider. Ohms law, V=I/R. Value and ratings, colour code. Example resistors. Simulator exercise ?
@@ -82,10 +82,9 @@ Rectifying AC, half wave, full wave, then smoothing with capacitors
 Passive versus active components. Transistor like a diode with a valve so 3 wires. 3rd wire controls valve and can turn on/off the current and as small effort to turn it can amplify. 
 Belongs to family of semiconductors. Many kinds (transistor, MOSFET, SCR/TRIAC) 
 
-* Radio
-Transformer -> inductor -> magnetism, radio waves, relay, motor, back EMF.
-
-
+* Wireless communication
+Electromagnet/loudspeaker/earphone/relay/motor, back emf again: magnetism from electricity. Electricity from magnetism. Transformer, inductor. 
+Radio waves, frequency./ bands & free/licence, aerial design.
 
 ### Building a computer from basic components
 
