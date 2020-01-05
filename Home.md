@@ -62,6 +62,7 @@ Hand out a selection of batteries. Assume building a project. What thoughts do t
 (car battery, torch, Raspberry Pi, USB supply, mobile phone, Tesla, house mains. Which are dangerous ? Even low voltage can start a fire if current high - power a combination of V & I.)
 Show clip art illustrating volt/amp/ohm. Discuss current. Discuss energy then power, emphasise difference. Discuss power requirements of various items (light bulb, sound system, heater, Tesla). Show formula for power. 
 What other forms of electricity are there ? Static, lightning. Discuss characteristics. Mention how static can damage electronics. Final discussion about tradeoffs when choosing a battery for a project. Mention internal leakage and internal resistance. (Could have a practical session now using simulator ?)
+https://pm1.narvii.com/6687/370a561d123dbb614b319034cb6cee1c19e222d2_hq.jpg
 
 * Connecting to gadgets
 Resistors - used to stop I/O pins floating, and to protect them (eg LED). Revisit clip art for volt/amp/ohm. Discuss how restriction leads to voltage drop. So can make a voltage divider. Ohms law, V=I/R. Value and ratings, colour code. Example resistors. Simulator exercise ?
@@ -69,9 +70,10 @@ Resistors - used to stop I/O pins floating, and to protect them (eg LED). Revisi
 * Cleaning the power supply
 Discuss spikes (transients), surges, dips, noise and effect on sensitive electronics.
 Show clip art for capacitor. Discuss how it smooths and is used in power supplies and surge protectors.
-Ask if DC can pass through. Can AC ? 
+Can DC can pass through ? Can AC ? 
 Describe supercapacitors. Pros/cons over batteries. How used in regenerative braking. Also some small gadgets and toys. How capacity is measured. Different chemistry, polarity, voltage, etc, similar to batteries. Example capacitors.
 Simulator exercise ?
+https://tinyurl.com/wwzd7nh
 
 * Protecting gadgets and getting DC from AC
 Use LED to introduce diodes, must be right way round. Show symbol and explain one way current.
