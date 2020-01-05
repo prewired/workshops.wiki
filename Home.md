@@ -73,7 +73,7 @@ Show clip art for capacitor. Discuss how it smooths and is used in power supplie
 Can DC can pass through ? Can AC ? 
 Describe supercapacitors. Pros/cons over batteries. How used in regenerative braking. Also some small gadgets and toys. How capacity is measured. Different chemistry, polarity, voltage, etc, similar to batteries. Example capacitors.
 Simulator exercise ?
-https://tinyurl.com/wwzd7nh
+https://github.com/prewired/workshops/blob/master/capacitor_anaogy.png
 
 * Protecting gadgets and getting DC from AC
 Use LED to introduce diodes, must be right way round. Show symbol and explain one way current.
